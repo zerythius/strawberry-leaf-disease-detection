@@ -8,11 +8,12 @@ A Convolutional Neural Network (CNN) model converted to **TensorFlow Lite (`.tfl
 Early detection of leaf diseases helps strawberry farmers prevent crop loss and reduce unnecessary pesticide use. This system takes an image of a strawberry leaf, runs lightweight inference using a `.tflite` model, and predicts the leaf condition along with confidence scores.
 
 ## 🏷️ Target Classes
-*(Sesuaikan daftar kelas di bawah ini dengan kelas pada dataset modelmu)*
+
 - **Healthy** (Daun Sehat)
 - **Leaf Scorch** (Hawar Daun)
 - **Angular Leafspot** (Bercak Daun Bersudut)
-- **Leaf Spot / Powdery Mildew** *(hapus atau ubah jika tidak termasuk dalam dataset)*
+- **Leaf Spot** (Bercak Daun)
+- **Powdery Mildew** (Embun Tepung)
 
 ---
 
