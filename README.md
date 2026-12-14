@@ -21,7 +21,7 @@ Early detection of leaf diseases helps strawberry farmers prevent crop loss and 
 - **Deep Learning:** TensorFlow / Keras (CNN Architecture)
 - **Edge Deployment:** TensorFlow Lite (`.tflite`)
 - **Web Interface:** Streamlit
-- **Language:** Python 3.x
+- **Language:** Python 3.14
 
 ---
 
