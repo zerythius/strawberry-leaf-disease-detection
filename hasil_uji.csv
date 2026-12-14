@@ -1,0 +1,16 @@
+file,label_sebenarnya,prediksi,keyakinan,status,top3
+angular_leafspot\angular_leafspot351.jpg,angular_leafspot,angular_leafspot,0.9855,,angular_leafspot 98.6%; leaf_scorch 1.4%; leaf_spot 0.0%
+angular_leafspot\angular_leafspot360.jpg,angular_leafspot,angular_leafspot,1.0,,angular_leafspot 100.0%; healthy 0.0%; leaf_scorch 0.0%
+angular_leafspot\angular_leafspot385.jpg,angular_leafspot,angular_leafspot,1.0,,angular_leafspot 100.0%; leaf_scorch 0.0%; leaf_spot 0.0%
+healthy\healthy_118.jpg,healthy,healthy,1.0,,healthy 100.0%; leaf_scorch 0.0%; angular_leafspot 0.0%
+healthy\healthy_332.jpg,healthy,healthy,1.0,,healthy 100.0%; leaf_scorch 0.0%; angular_leafspot 0.0%
+healthy\healthy_421.jpg,healthy,healthy,1.0,,healthy 100.0%; leaf_scorch 0.0%; angular_leafspot 0.0%
+leaf_scorch\Strawberry___Leaf_scorch_827.jpg,leaf_scorch,leaf_scorch,1.0,,leaf_scorch 100.0%; healthy 0.0%; angular_leafspot 0.0%
+leaf_scorch\Strawberry___Leaf_scorch_844.jpg,leaf_scorch,leaf_scorch,0.9992,,leaf_scorch 99.9%; angular_leafspot 0.1%; leaf_spot 0.0%
+leaf_scorch\Strawberry___Leaf_scorch_999.jpg,leaf_scorch,leaf_scorch,1.0,,leaf_scorch 100.0%; angular_leafspot 0.0%; healthy 0.0%
+leaf_spot\leaf_spot2.jpg,leaf_spot,leaf_spot,0.9973,,leaf_spot 99.7%; angular_leafspot 0.3%; powdery_mildew_leaf 0.0%
+leaf_spot\leaf_spot28.jpg,leaf_spot,leaf_spot,0.9999,,leaf_spot 100.0%; angular_leafspot 0.0%; powdery_mildew_leaf 0.0%
+leaf_spot\leaf_spot71.jpg,leaf_spot,leaf_spot,0.9971,,leaf_spot 99.7%; angular_leafspot 0.3%; powdery_mildew_leaf 0.0%
+powdery_mildew_leaf\powdery_mildew_leaf237.jpg,powdery_mildew_leaf,powdery_mildew_leaf,1.0,,powdery_mildew_leaf 100.0%; leaf_spot 0.0%; angular_leafspot 0.0%
+powdery_mildew_leaf\powdery_mildew_leaf301.jpg,powdery_mildew_leaf,powdery_mildew_leaf,1.0,,powdery_mildew_leaf 100.0%; leaf_spot 0.0%; angular_leafspot 0.0%
+powdery_mildew_leaf\powdery_mildew_leaf81.jpg,powdery_mildew_leaf,powdery_mildew_leaf,1.0,,powdery_mildew_leaf 100.0%; leaf_spot 0.0%; angular_leafspot 0.0%
